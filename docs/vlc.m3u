@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-11-29T22:58:18.246824+00:00
+# 自动维护：2026-11-30T00:33:07.975784+00:00
 # VLC/Kodi 增强版：含断流重连与缓冲优化（普通播放器请用 live.m3u）
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="大陆",ABN 中国频道
 #EXTVLCOPT:http-reconnect=true
@@ -600,7 +600,7 @@ https://live.streamingfast.net/osmflivech1.m3u8
 #EXTINF:-1 tvg-id="HBOAsia.sg@Taiwan" tvg-name="HBO 亚洲(中国台湾)" tvg-logo="https://i.imgur.com/cE2gBt6.png" group-title="中国台湾",HBO 亚洲(中国台湾)
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
-http://125.227.210.55:1003/VideoInput/play.ts
+http://103.148.210.190:8000/play/a0s8/index.m3u8
 #EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="客家电视" tvg-logo="https://i.imgur.com/1CdGSbU.png" group-title="中国台湾",客家电视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
