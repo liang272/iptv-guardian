@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-12-07T22:34:15.038971+00:00
+# 自动维护：2026-12-07T23:34:37.848022+00:00
 # VLC/Kodi 增强版：含断流重连与缓冲优化（普通播放器请用 live.m3u）
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="大陆",ABN 中国频道
 #EXTVLCOPT:http-reconnect=true
@@ -117,6 +117,10 @@ http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV 高尔夫·网球" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="大陆",CCTV 高尔夫·网球
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTVHealth.cn@HD" tvg-name="CCTV 健康" tvg-logo="https://i.imgur.com/AzpRtCz.png" group-title="大陆",CCTV 健康
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -793,10 +797,6 @@ http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-#EXTINF:-1 tvg-id="CCTVGolfTennis.cn@HD" tvg-name="CCTV 高尔夫·网球" tvg-logo="https://i.imgur.com/iqJJTmH.png" group-title="待修复·大陆",CCTV 高尔夫·网球
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND 中学生电影频道" tvg-logo="https://i.imgur.com/4uG8HsQ.png" group-title="待修复·大陆",CND 中学生电影频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
