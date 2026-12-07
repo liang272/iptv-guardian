@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-12-06T23:00:21.376763+00:00
+# 自动维护：2026-12-07T00:32:13.541697+00:00
 # VLC/Kodi 增强版：含断流重连与缓冲优化（普通播放器请用 live.m3u）
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="大陆",ABN 中国频道
 #EXTVLCOPT:http-reconnect=true
@@ -221,10 +221,18 @@ http://117.156.28.119/270000001111/1110000028/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
+#EXTINF:-1 tvg-id="FujianChildrensChannel.cn@SD" tvg-name="Fujian 少儿 频道" tvg-logo="https://i.imgur.com/0lhiBNa.png" group-title="大陆",Fujian 少儿 频道
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 #EXTINF:-1 tvg-id="FujianComprehensiveChannel.cn@SD" tvg-name="福建综合频道" tvg-logo="https://i.imgur.com/rePTGa6.png" group-title="大陆",福建综合频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://120.39.52.202:5140/福建综合
+#EXTINF:-1 tvg-id="FujianStraitsTV.cn@SD" tvg-name="Fujian Straits 电视台" tvg-logo="https://i.imgur.com/oNM7aiL.png" group-title="大陆",Fujian Straits 电视台
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8
 #EXTINF:-1 tvg-id="GoldenEagleCartoon.cn@SD" tvg-name="金鹰卡通" tvg-logo="https://i.imgur.com/xfVHrKQ.png" group-title="大陆",金鹰卡通
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -413,6 +421,10 @@ http://stream2.xiancity.cn/xatv3/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://stream2.xiancity.cn/xatv5/playlist.m3u8
+#EXTINF:-1 tvg-id="XiamenStarTVChina.cn@SD" tvg-name="Xiamen Star 电视台 China" tvg-logo="https://i.imgur.com/vDwOXvz.png" group-title="大陆",Xiamen Star 电视台 China
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8
 #EXTINF:-1 tvg-id="XinjiangTV1.cn@SD" tvg-name="新疆卫视" tvg-logo="https://i.imgur.com/VLaQYn4.png" group-title="大陆",新疆卫视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
