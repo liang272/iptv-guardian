@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-12-09T11:56:15.528622+00:00
+# 自动维护：2026-12-10T02:35:23.723523+00:00
 # 纯净版：只保留未确认失效的频道
 # 通用兼容格式：频道信息行之后紧跟播放地址
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" group-title="大陆",ABN 中国频道
@@ -296,8 +296,6 @@ http://seb.sason.top/sc/hsxw_fhd.m3u8
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-id="CinemaxAsia.sg@Taiwan" tvg-name="Cinemax 亚洲(中国台湾)" group-title="中国台湾",Cinemax 亚洲(中国台湾)
 http://125.227.210.55:1001/VideoInput/play.ts
-#EXTINF:-1 tvg-id="DaAi2.tw@SD" tvg-name="大爱二台" group-title="中国台湾",大爱二台
-http://nmk.ioapk.com:5050/4gtv-live106/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-name="Discovery 探索频道(中国台湾)" group-title="中国台湾",Discovery 探索频道(中国台湾)
 http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-id="EBCFinancialNews.tw@SD" tvg-name="东森财经新闻" group-title="中国台湾",东森财经新闻
@@ -316,8 +314,6 @@ https://live.streamingfast.net/osmflivech1.m3u8
 http://202.150.165.66:8088/play/100-HBO/index.m3u8
 #EXTINF:-1 tvg-id="HakkaTV.tw@SD" tvg-name="客家电视" group-title="中国台湾",客家电视
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
-#EXTINF:-1 tvg-id="MOMOTV.tw@SD" tvg-name="MOMO 综合台" group-title="中国台湾",MOMO 综合台
-http://nmk.ioapk.com:5050/4gtv-live107/index.m3u8
 #EXTINF:-1 tvg-id="NTDTVAsiaPacific.us@SD" tvg-name="新唐人亚太电视" group-title="中国台湾",新唐人亚太电视
 https://live.ntdtv.com/aplive200/playlist.m3u8
 #EXTINF:-1 tvg-id="SETNews.tw@SD" tvg-name="三立新闻" group-title="中国台湾",三立新闻
@@ -394,5 +390,3 @@ https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
 https://live.mana2.my/Tv2/index.m3u8?auth_key=1745177833-e4f0090e3d3b4ed1b2b4f5df87a24d34-0-d43f8be1101f9bb00363d62de6514e4d&token=1745177833-e4f0090e3d3b4ed1b2b4f5df87a24d34-0-d43f8be1101f9bb00363d62de6514e4d
 #EXTINF:-1 tvg-id="WCETVDigitalChannel318.us@SD" tvg-name="WCETV 数字31.8频道" group-title="华语",WCETV 数字31.8频道
 https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
-#EXTINF:-1 tvg-id="meWATCHLIVE1.sg@SD" tvg-name="meWATCH 直播1台" group-title="华语",meWATCH 直播1台
-https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
