@@ -13,17 +13,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801332,
-     "lat_ema": 214,
+     "last_ok": 1797040446.6297746,
+     "lat_ema": 160,
      "quality": 3,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "andotvcn": {
@@ -39,17 +39,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 704,
+     "ok": 705,
      "consec_fail": 0,
-     "last_ok": 1796978153.080138,
-     "lat_ema": 1393,
+     "last_ok": 1797040446.629781,
+     "lat_ema": 1670,
      "quality": 3,
      "unknown": 7
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "angeltvin": {
@@ -67,28 +67,28 @@
      "weight": 6.0,
      "fail": 709,
      "consec_fail": 709,
-     "unknown": 1
+     "unknown": 2
     },
     {
      "url": "https://cdn.pishow.tv/ott/live/453/master.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 710,
+     "ok": 711,
      "fail": 0,
      "unknown": 1,
      "consec_fail": 0,
-     "lat_ema": 731,
+     "lat_ema": 696,
      "quality": 2,
-     "last_ok": 1796978153.0801404
+     "last_ok": 1797040446.6297843
     },
     {
      "url": "https://janya-digimix.akamaized.net/vglive-sk-904559/africa/ngrp:angelafrica_all/playlist.m3u8",
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 710,
+     "fail": 711,
      "unknown": 0,
-     "consec_fail": 710,
+     "consec_fail": 711,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -98,9 +98,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 710,
+     "fail": 711,
      "unknown": 0,
-     "consec_fail": 710,
+     "consec_fail": 711,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -110,9 +110,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 710,
+     "fail": 711,
      "unknown": 0,
-     "consec_fail": 710,
+     "consec_fail": 711,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -122,9 +122,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 710,
+     "fail": 711,
      "unknown": 0,
-     "consec_fail": 710,
+     "consec_fail": 711,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -134,9 +134,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 710,
+     "fail": 711,
      "unknown": 0,
-     "consec_fail": 710,
+     "consec_fail": 711,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -251,8 +251,8 @@
     }
    ],
    "switches": 1,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8"
@@ -270,18 +270,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 687,
+     "ok": 688,
      "consec_fail": 0,
-     "last_ok": 1796978153.080142,
-     "lat_ema": 1102,
+     "last_ok": 1797040446.6297877,
+     "lat_ema": 963,
      "quality": 4,
      "unknown": 22,
      "fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "anshuncomprehensivenewschannelcn": {
@@ -297,11 +297,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -318,17 +318,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 699,
+     "ok": 700,
      "consec_fail": 0,
-     "last_ok": 1796978153.080145,
-     "lat_ema": 1522,
+     "last_ok": 1797040446.6297925,
+     "lat_ema": 1670,
      "quality": 4,
      "unknown": 12
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "beijingsatellitetvcn": {
@@ -344,7 +344,7 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     },
     {
      "url": "http://go.bkpcp.top/mg/bjws",
@@ -354,7 +354,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -371,11 +371,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -392,18 +392,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 627,
+     "ok": 628,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801508,
-     "lat_ema": 718,
+     "last_ok": 1797040446.6297994,
+     "lat_ema": 775,
      "quality": 3,
      "fail": 2,
      "unknown": 82
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "brtvkakuchildrenschannelcn": {
@@ -419,11 +419,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -440,17 +440,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 706,
+     "ok": 707,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801542,
-     "lat_ema": 808,
+     "last_ok": 1797040446.6298041,
+     "lat_ema": 594,
      "quality": 1,
      "unknown": 5
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvplus2cn": {
@@ -466,18 +466,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 699,
+     "ok": 700,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801556,
-     "lat_ema": 717,
+     "last_ok": 1797040446.6298068,
+     "lat_ema": 539,
      "quality": 1,
      "unknown": 4,
      "fail": 8
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv1cn": {
@@ -493,10 +493,10 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.080157,
-     "lat_ema": 198,
+     "last_ok": 1797040446.6298091,
+     "lat_ema": 561,
      "quality": 3,
      "fail": 1
     },
@@ -505,8 +505,8 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 687,
-     "consec_fail": 11,
+     "fail": 688,
+     "consec_fail": 12,
      "ok": 24,
      "last_ok": 1796678830.8908422,
      "lat_ema": 954,
@@ -514,8 +514,8 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv2cn": {
@@ -531,16 +531,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801585,
-     "lat_ema": 167,
+     "last_ok": 1797040446.6298115,
+     "lat_ema": 151,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv3cn": {
@@ -556,16 +556,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801594,
-     "lat_ema": 253,
+     "last_ok": 1797040446.6298137,
+     "lat_ema": 596,
      "quality": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv4kcn": {
@@ -581,8 +581,8 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 670,
-     "consec_fail": 21,
+     "fail": 671,
+     "consec_fail": 22,
      "ok": 41,
      "last_ok": 1796637272.560231,
      "lat_ema": 1085,
@@ -590,7 +590,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796637231.9162753,
    "healthy": false
   },
@@ -607,13 +607,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 641,
-     "consec_fail": 641,
+     "fail": 642,
+     "consec_fail": 642,
      "unknown": 70
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -630,8 +630,8 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 654,
-     "consec_fail": 654,
+     "fail": 655,
+     "consec_fail": 655,
      "unknown": 1
     },
     {
@@ -639,17 +639,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 655,
+     "ok": 656,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801625,
-     "lat_ema": 174,
+     "last_ok": 1797040446.6298182,
+     "lat_ema": 189,
      "quality": 4,
      "unknown": 56
     }
    ],
    "switches": 1,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv7cn": {
@@ -665,16 +665,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080164,
-     "lat_ema": 168,
+     "last_ok": 1797040446.62982,
+     "lat_ema": 552,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv8cn": {
@@ -690,17 +690,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801651,
-     "lat_ema": 168,
+     "last_ok": 1797040446.6298223,
+     "lat_ema": 549,
      "quality": 3,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv8kcn": {
@@ -716,17 +716,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801663,
-     "lat_ema": 169,
+     "last_ok": 1797040446.629824,
+     "lat_ema": 152,
      "quality": 4,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv9cn": {
@@ -747,11 +747,11 @@
      "last_ok": 1796050323.1832128,
      "lat_ema": 100,
      "quality": 4,
-     "unknown": 146
+     "unknown": 147
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796050290.6127505,
    "healthy": true
   },
@@ -768,16 +768,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801682,
-     "lat_ema": 166,
+     "last_ok": 1797040446.629827,
+     "lat_ema": 547,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv11cn": {
@@ -793,16 +793,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801692,
-     "lat_ema": 165,
+     "last_ok": 1797040446.6298287,
+     "lat_ema": 544,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv12cn": {
@@ -818,17 +818,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801704,
-     "lat_ema": 288,
+     "last_ok": 1797040446.6298306,
+     "lat_ema": 614,
      "quality": 4,
      "fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv13cn": {
@@ -844,10 +844,10 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801716,
-     "lat_ema": 179,
+     "last_ok": 1797040446.6298325,
+     "lat_ema": 559,
      "quality": 3
     },
     {
@@ -855,8 +855,8 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 710,
-     "consec_fail": 443,
+     "fail": 711,
+     "consec_fail": 444,
      "ok": 1,
      "last_ok": 1794976005.3140962,
      "lat_ema": 4299,
@@ -864,8 +864,8 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv14cn": {
@@ -881,17 +881,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801725,
-     "lat_ema": 167,
+     "last_ok": 1797040446.6298342,
+     "lat_ema": 151,
      "quality": 4,
      "fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv15cn": {
@@ -907,16 +907,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801735,
-     "lat_ema": 167,
+     "last_ok": 1797040446.6298358,
+     "lat_ema": 151,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv16cn": {
@@ -932,12 +932,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -954,17 +954,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801752,
-     "lat_ema": 176,
+     "last_ok": 1797040446.6298387,
+     "lat_ema": 548,
      "quality": 3,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvbilliardscn": {
@@ -980,16 +980,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080176,
-     "lat_ema": 238,
+     "last_ok": 1797040446.6298406,
+     "lat_ema": 216,
      "quality": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvcultureofqualitycn": {
@@ -1005,16 +1005,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080177,
-     "lat_ema": 288,
+     "last_ok": 1797040446.629843,
+     "lat_ema": 246,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvgolftenniscn": {
@@ -1030,17 +1030,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.080178,
-     "lat_ema": 549,
+     "last_ok": 1797040446.6298447,
+     "lat_ema": 403,
      "quality": 3,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvhealthcn": {
@@ -1056,16 +1056,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801792,
-     "lat_ema": 166,
+     "last_ok": 1797040446.6298466,
+     "lat_ema": 172,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvnostalgiatheatercn": {
@@ -1081,16 +1081,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.08018,
-     "lat_ema": 195,
+     "last_ok": 1797040446.6298738,
+     "lat_ema": 190,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvstormfootballcn": {
@@ -1106,16 +1106,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080181,
-     "lat_ema": 194,
+     "last_ok": 1797040446.6298776,
+     "lat_ema": 190,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvstormmusiccn": {
@@ -1131,16 +1131,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801818,
-     "lat_ema": 218,
+     "last_ok": 1797040446.6298795,
+     "lat_ema": 204,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvstormtheatercn": {
@@ -1156,16 +1156,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801826,
-     "lat_ema": 199,
+     "last_ok": 1797040446.6298814,
+     "lat_ema": 601,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvthefirsttheatercn": {
@@ -1181,16 +1181,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801833,
-     "lat_ema": 775,
+     "last_ok": 1797040446.6298833,
+     "lat_ema": 539,
      "quality": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvweapontechnologycn": {
@@ -1206,16 +1206,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801842,
-     "lat_ema": 537,
+     "last_ok": 1797040446.6298852,
+     "lat_ema": 395,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvwomensfashioncn": {
@@ -1231,16 +1231,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801854,
-     "lat_ema": 204,
+     "last_ok": 1797040446.6298866,
+     "lat_ema": 194,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctvworldgeographycn": {
@@ -1256,17 +1256,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801861,
-     "lat_ema": 203,
+     "last_ok": 1797040446.6298885,
+     "lat_ema": 193,
      "quality": 4,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cetv1cn": {
@@ -1282,11 +1282,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1303,11 +1303,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1324,17 +1324,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 643,
+     "ok": 644,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801885,
-     "lat_ema": 885,
+     "last_ok": 1797040446.6298923,
+     "lat_ema": 1018,
      "quality": 4,
      "fail": 68
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "chcactioncn": {
@@ -1350,11 +1350,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1371,11 +1371,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1392,18 +1392,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 695,
+     "ok": 696,
      "consec_fail": 0,
-     "last_ok": 1796978153.080191,
-     "lat_ema": 1314,
+     "last_ok": 1797040446.6298964,
+     "lat_ema": 1371,
      "quality": 3,
      "unknown": 14,
      "fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "chinaweatherchannelcn": {
@@ -1419,11 +1419,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1440,17 +1440,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801926,
-     "lat_ema": 1897,
+     "last_ok": 1797040446.6299,
+     "lat_ema": 2278,
      "quality": 4,
      "fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "chuzhounewschannelcn": {
@@ -1466,11 +1466,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1487,11 +1487,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1508,11 +1508,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1529,11 +1529,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1551,11 +1551,12 @@
      "fails": 0,
      "weight": 6.0,
      "fail": 711,
-     "consec_fail": 711
+     "consec_fail": 711,
+     "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -1572,11 +1573,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1593,17 +1594,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0801969,
-     "lat_ema": 2075,
+     "last_ok": 1797040446.6299093,
+     "lat_ema": 2276,
      "quality": 0,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "dragontvinternationalcn": {
@@ -1619,13 +1620,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 692,
-     "consec_fail": 692,
+     "fail": 693,
+     "consec_fail": 693,
      "unknown": 19
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -1642,11 +1643,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1663,11 +1664,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1684,11 +1685,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1705,11 +1706,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1726,16 +1727,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802007,
-     "lat_ema": 154,
+     "last_ok": 1797040446.6299157,
+     "lat_ema": 213,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "guangxivarietytravelchannelcn": {
@@ -1751,18 +1752,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 695,
+     "ok": 696,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802016,
-     "lat_ema": 444,
+     "last_ok": 1797040446.6299174,
+     "lat_ema": 481,
      "quality": 4,
      "fail": 1,
      "unknown": 15
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "guangzhoutvcn": {
@@ -1778,17 +1779,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 697,
+     "ok": 698,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802028,
-     "lat_ema": 1615,
+     "last_ok": 1797040446.6299193,
+     "lat_ema": 1623,
      "quality": 3,
      "unknown": 14
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "guizhoutvcn": {
@@ -1804,11 +1805,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1825,17 +1826,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.080204,
-     "lat_ema": 1149,
+     "last_ok": 1797040446.6299222,
+     "lat_ema": 1231,
      "quality": 0,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "harbinmoviechannelcn": {
@@ -1851,17 +1852,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802052,
-     "lat_ema": 954,
+     "last_ok": 1797040446.6299238,
+     "lat_ema": 1087,
      "quality": 0,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hebeitvcn": {
@@ -1877,17 +1878,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802064,
-     "lat_ema": 1348,
+     "last_ok": 1797040446.6299255,
+     "lat_ema": 1368,
      "quality": 3,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hebinewschannelcn": {
@@ -1904,12 +1905,12 @@
      "fails": 0,
      "weight": 6.0,
      "unknown": 563,
-     "fail": 148,
-     "consec_fail": 148
+     "fail": 149,
+     "consec_fail": 149
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -1926,11 +1927,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1947,11 +1948,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1968,11 +1969,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -1989,12 +1990,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2011,18 +2012,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 687,
+     "ok": 688,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802102,
-     "lat_ema": 945,
+     "last_ok": 1797040446.6299326,
+     "lat_ema": 998,
      "quality": 4,
      "fail": 23,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hunannewschannelcn": {
@@ -2038,13 +2039,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 557,
-     "consec_fail": 557,
+     "fail": 558,
+     "consec_fail": 558,
      "unknown": 154
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2061,13 +2062,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 557,
-     "consec_fail": 557,
+     "fail": 558,
+     "consec_fail": 558,
      "unknown": 154
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2084,17 +2085,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802133,
-     "lat_ema": 1200,
+     "last_ok": 1797040446.629937,
+     "lat_ema": 1278,
      "quality": 3,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hunanwomenschannelcn": {
@@ -2110,13 +2111,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 558,
-     "consec_fail": 558,
+     "fail": 559,
+     "consec_fail": 559,
      "unknown": 153
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2133,11 +2134,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2154,11 +2155,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2175,11 +2176,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2196,11 +2197,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2217,13 +2218,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 709,
+     "unknown": 710,
      "fail": 2,
      "consec_fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2240,11 +2241,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2261,11 +2262,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2282,13 +2283,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2305,13 +2306,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2328,13 +2329,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2351,13 +2352,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2374,13 +2375,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2397,11 +2398,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2418,13 +2419,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 694,
-     "consec_fail": 694,
+     "fail": 695,
+     "consec_fail": 695,
      "unknown": 17
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2441,13 +2442,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 693,
-     "consec_fail": 693,
+     "fail": 694,
+     "consec_fail": 694,
      "unknown": 18
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2464,13 +2465,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 690,
-     "consec_fail": 690,
+     "fail": 691,
+     "consec_fail": 691,
      "unknown": 21
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2487,13 +2488,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 698,
-     "consec_fail": 698,
+     "fail": 699,
+     "consec_fail": 699,
      "unknown": 13
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2510,17 +2511,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 679,
+     "ok": 680,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802238,
-     "lat_ema": 1641,
+     "last_ok": 1797040446.6299558,
+     "lat_ema": 1757,
      "quality": 4,
      "unknown": 32
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "jiuquantvnewscomprehensivechannelcn": {
@@ -2536,11 +2537,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2557,18 +2558,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 602,
+     "ok": 603,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802252,
-     "lat_ema": 438,
+     "last_ok": 1797040446.6299584,
+     "lat_ema": 470,
      "quality": 4,
      "fail": 93,
      "unknown": 16
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "lanzhoucomprehensivenewschannelcn": {
@@ -2584,17 +2585,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802267,
-     "lat_ema": 1380,
+     "last_ok": 1797040446.6299598,
+     "lat_ema": 1377,
      "quality": 4,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "lanzhouculturetourismchannelcn": {
@@ -2610,17 +2611,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802276,
-     "lat_ema": 1339,
+     "last_ok": 1797040446.6299617,
+     "lat_ema": 1272,
      "quality": 4,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "liangshantvcn": {
@@ -2636,11 +2637,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2657,13 +2658,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 709,
+     "unknown": 710,
      "fail": 2,
      "consec_fail": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2680,13 +2681,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -2703,11 +2704,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2726,16 +2727,16 @@
      },
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802307,
-     "lat_ema": 1098,
+     "last_ok": 1797040446.6299672,
+     "lat_ema": 1374,
      "quality": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "ningxiasatellitechannelcn": {
@@ -2751,11 +2752,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2772,11 +2773,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2793,11 +2794,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2814,11 +2815,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2835,17 +2836,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 653,
+     "ok": 654,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802338,
-     "lat_ema": 1292,
+     "last_ok": 1797040446.629973,
+     "lat_ema": 1164,
      "quality": 4,
      "unknown": 58
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "qtv3cn": {
@@ -2861,11 +2862,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2882,11 +2883,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2903,18 +2904,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 653,
+     "ok": 654,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802357,
-     "lat_ema": 902,
+     "last_ok": 1797040446.6299763,
+     "lat_ema": 756,
      "quality": 4,
      "unknown": 55,
      "fail": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "qtv6cn": {
@@ -2930,11 +2931,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2951,11 +2952,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2972,11 +2973,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -2993,12 +2994,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3015,12 +3016,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3037,12 +3038,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3059,12 +3060,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3081,12 +3082,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3103,12 +3104,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3125,13 +3126,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 700,
-     "consec_fail": 700,
+     "fail": 701,
+     "consec_fail": 701,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3148,11 +3149,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3169,11 +3170,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3190,17 +3191,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 700,
+     "ok": 701,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802438,
-     "lat_ema": 1096,
+     "last_ok": 1797040446.6299899,
+     "lat_ema": 1663,
      "quality": 4,
      "unknown": 11
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "tianjintvcn": {
@@ -3216,11 +3217,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3237,13 +3238,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 704,
-     "consec_fail": 704,
+     "fail": 705,
+     "consec_fail": 705,
      "unknown": 7
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3260,18 +3261,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 642,
+     "ok": 643,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802462,
-     "lat_ema": 1176,
+     "last_ok": 1797040446.629994,
+     "lat_ema": 1086,
      "quality": 4,
      "fail": 65,
      "unknown": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "voatvchinacn": {
@@ -3287,18 +3288,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802474,
-     "lat_ema": 314,
+     "last_ok": 1797040446.629996,
+     "lat_ema": 282,
      "quality": 4,
      "unknown": 1,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "xianbusinessinformationchannelcn": {
@@ -3314,11 +3315,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3335,11 +3336,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3356,11 +3357,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3382,11 +3383,11 @@
      "last_ok": 1795571377.3190851,
      "lat_ema": 598,
      "quality": 3,
-     "unknown": 275
+     "unknown": 276
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1795571344.1778476,
    "healthy": true
   },
@@ -3408,11 +3409,11 @@
      "last_ok": 1795571377.3190863,
      "lat_ema": 604,
      "quality": 3,
-     "unknown": 274
+     "unknown": 275
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1795571344.1778476,
    "healthy": true
   },
@@ -3429,17 +3430,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 653,
+     "ok": 654,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802512,
-     "lat_ema": 904,
+     "last_ok": 1797040446.6300025,
+     "lat_ema": 803,
      "quality": 4,
      "unknown": 58
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "xizangtvchinesecn": {
@@ -3455,18 +3456,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 665,
+     "ok": 666,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802522,
-     "lat_ema": 1400,
+     "last_ok": 1797040446.630004,
+     "lat_ema": 1864,
      "quality": 4,
      "unknown": 22,
      "fail": 24
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "xizangtvtibetancn": {
@@ -3482,17 +3483,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.080253,
-     "lat_ema": 1787,
+     "last_ok": 1797040446.6300056,
+     "lat_ema": 1783,
      "quality": 3,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "xuzhoueconomiclifechannelcn": {
@@ -3508,11 +3509,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3529,11 +3530,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3550,17 +3551,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 532,
+     "ok": 533,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802553,
-     "lat_ema": 1123,
+     "last_ok": 1797040446.6300092,
+     "lat_ema": 2301,
      "quality": 4,
      "unknown": 179
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "yichangsanxiatravellifechannelcn": {
@@ -3581,11 +3582,11 @@
      "last_ok": 1796978153.080256,
      "lat_ema": 1299,
      "quality": 4,
-     "unknown": 181
+     "unknown": 182
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796978112.2245839,
    "healthy": true
   },
@@ -3602,11 +3603,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3623,11 +3624,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3644,17 +3645,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 688,
+     "ok": 689,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802584,
-     "lat_ema": 1304,
+     "last_ok": 1797040446.630014,
+     "lat_ema": 1847,
      "quality": 4,
      "unknown": 23
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "zhejiangsatellitetvcn": {
@@ -3670,11 +3671,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3697,11 +3698,11 @@
      "last_ok": 1794496677.123407,
      "lat_ema": 428,
      "quality": 4,
-     "unknown": 587
+     "unknown": 588
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1794496644.65766,
    "healthy": true
   },
@@ -3718,11 +3719,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3739,11 +3740,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3766,11 +3767,11 @@
      "last_ok": 1794496677.1234097,
      "lat_ema": 430,
      "quality": 4,
-     "unknown": 587
+     "unknown": 588
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1794496644.65766,
    "healthy": true
   },
@@ -3787,12 +3788,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3809,12 +3810,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3831,12 +3832,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -3859,7 +3860,7 @@
      "headers": {},
      "fails": 0,
      "weight": 7.0,
-     "unknown": 711
+     "unknown": 712
     },
     {
      "url": "http://43.251.102.18:4000/play/a00g",
@@ -3869,7 +3870,7 @@
     }
    ],
    "switches": 1,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1794098288.355813,
    "healthy": true
   },
@@ -3892,11 +3893,11 @@
      "last_ok": 1794496677.1234143,
      "lat_ema": 429,
      "quality": 4,
-     "unknown": 587
+     "unknown": 588
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1794496644.65766,
    "healthy": true
   },
@@ -3913,16 +3914,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802655,
-     "lat_ema": 569,
+     "last_ok": 1797040446.630027,
+     "lat_ema": 466,
      "quality": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "phoenixchinesechannelhk": {
@@ -3938,11 +3939,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3959,11 +3960,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -3982,16 +3983,16 @@
      "weight": 6.0,
      "fail": 299,
      "consec_fail": 0,
-     "ok": 411,
-     "last_ok": 1796978153.0802681,
-     "lat_ema": 669,
+     "ok": 412,
+     "last_ok": 1797040446.630031,
+     "lat_ema": 547,
      "quality": 4,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "rthktv32hk": {
@@ -4007,12 +4008,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4029,12 +4030,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4051,12 +4052,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4073,12 +4074,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4095,17 +4096,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.080272,
-     "lat_ema": 282,
+     "last_ok": 1797040446.6300375,
+     "lat_ema": 261,
      "quality": 4,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "canalmacaumo": {
@@ -4121,11 +4122,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4144,16 +4145,16 @@
      },
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802736,
-     "lat_ema": 811,
+     "last_ok": 1797040446.6300402,
+     "lat_ema": 1192,
      "quality": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "tdmentertainmentmo": {
@@ -4169,11 +4170,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4190,11 +4191,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4211,11 +4212,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4232,11 +4233,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4253,11 +4254,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4279,24 +4280,24 @@
      "last_ok": 1796007638.7222533,
      "lat_ema": 765,
      "quality": 3,
-     "unknown": 153
+     "unknown": 154
     },
     {
      "url": "https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 710,
+     "ok": 711,
      "fail": 1,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 145,
+     "lat_ema": 160,
      "quality": 1,
-     "last_ok": 1796978153.0802774
+     "last_ok": 1797040446.6300476
     }
    ],
    "switches": 3,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "http://125.227.210.55:3056/VideoInput/play.ts"
@@ -4353,7 +4354,7 @@
      "weight": 3.0,
      "ok": 102,
      "fail": 0,
-     "unknown": 128,
+     "unknown": 129,
      "consec_fail": 0,
      "lat_ema": 481,
      "quality": 4,
@@ -4373,7 +4374,7 @@
     }
    ],
    "switches": 9,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796128240.1339512,
    "healthy": true,
    "active_headers": {},
@@ -4392,18 +4393,18 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 705,
+     "ok": 706,
      "consec_fail": 0,
-     "last_ok": 1796978153.080279,
-     "lat_ema": 702,
+     "last_ok": 1797040446.6300504,
+     "lat_ema": 731,
      "quality": 3,
      "unknown": 5,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cgntvchinesetw": {
@@ -4419,16 +4420,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802798,
-     "lat_ema": 380,
+     "last_ok": 1797040446.630052,
+     "lat_ema": 532,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cinemaxasiasg": {
@@ -4449,7 +4450,7 @@
      "last_ok": 1796004012.438296,
      "lat_ema": 914,
      "quality": 0,
-     "unknown": 153
+     "unknown": 154
     },
     {
      "url": "https://tinyurl.com/44efw2rx",
@@ -4489,7 +4490,7 @@
     }
    ],
    "switches": 2,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796003980.2373443,
    "healthy": true,
    "active_headers": {},
@@ -4508,11 +4509,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4529,11 +4530,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4550,12 +4551,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4573,24 +4574,24 @@
      "fails": 0,
      "weight": 6.0,
      "unknown": 708,
-     "fail": 3,
-     "consec_fail": 3
+     "fail": 4,
+     "consec_fail": 4
     },
     {
      "url": "https://pulltv2.wanfudaluye.com/live/tv2.m3u8",
      "headers": {},
      "weight": 6.0,
      "ok": 0,
-     "fail": 3,
+     "fail": 4,
      "unknown": 0,
-     "consec_fail": 3,
+     "consec_fail": 4,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4607,12 +4608,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4634,11 +4635,11 @@
      "last_ok": 1796004012.4383004,
      "lat_ema": 939,
      "quality": 0,
-     "unknown": 153
+     "unknown": 154
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796003980.2373443,
    "healthy": true
   },
@@ -4655,11 +4656,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4676,13 +4677,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 695,
+     "unknown": 696,
      "fail": 16,
      "consec_fail": 16
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4699,11 +4700,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4720,11 +4721,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4741,11 +4742,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -4762,17 +4763,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 686,
+     "ok": 687,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802877,
-     "lat_ema": 528,
+     "last_ok": 1797040446.6300652,
+     "lat_ema": 548,
      "quality": 4,
      "unknown": 25
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "goodtvtw": {
@@ -4788,17 +4789,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 686,
+     "ok": 687,
      "consec_fail": 0,
-     "last_ok": 1796978153.080289,
-     "lat_ema": 510,
+     "last_ok": 1797040446.6300664,
+     "lat_ema": 542,
      "quality": 4,
      "unknown": 25
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hakkatvtw": {
@@ -4814,17 +4815,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802896,
-     "lat_ema": 139,
+     "last_ok": 1797040446.6300683,
+     "lat_ema": 177,
      "quality": 4,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "hboasiasg": {
@@ -4853,7 +4854,7 @@
      "weight": 3.0,
      "ok": 136,
      "fail": 0,
-     "unknown": 575,
+     "unknown": 576,
      "consec_fail": 0,
      "lat_ema": 804,
      "quality": 4,
@@ -4897,7 +4898,7 @@
     }
    ],
    "switches": 15,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796136135.5231252,
    "healthy": true,
    "active_headers": {},
@@ -4916,12 +4917,12 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4939,12 +4940,12 @@
      "fails": 0,
      "weight": 6.0,
      "unknown": 708,
-     "fail": 3,
-     "consec_fail": 3
+     "fail": 4,
+     "consec_fail": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -4961,17 +4962,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802927,
-     "lat_ema": 346,
+     "last_ok": 1797040446.6300728,
+     "lat_ema": 280,
      "quality": 4,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "pts3tw": {
@@ -4987,13 +4988,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 694,
+     "unknown": 695,
      "fail": 17,
      "consec_fail": 17
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -5010,11 +5011,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -5031,13 +5032,13 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 694,
+     "unknown": 695,
      "fail": 17,
      "consec_fail": 17
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -5054,16 +5055,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802953,
-     "lat_ema": 145,
+     "last_ok": 1797040446.6300771,
+     "lat_ema": 178,
      "quality": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "taiwanindigenoustvtw": {
@@ -5079,17 +5080,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 709,
+     "ok": 710,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802965,
-     "lat_ema": 947,
+     "last_ok": 1797040446.6300788,
+     "lat_ema": 1025,
      "quality": 3,
      "unknown": 2
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "ttvtw": {
@@ -5105,11 +5106,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -5131,11 +5132,11 @@
      "last_ok": 1796247731.4721224,
      "lat_ema": 205,
      "quality": 0,
-     "unknown": 112
+     "unknown": 113
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796247690.7556398,
    "healthy": true
   },
@@ -5152,11 +5153,11 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -5173,16 +5174,16 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0802996,
-     "lat_ema": 73,
+     "last_ok": 1797040446.6300828,
+     "lat_ema": 93,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "wxtvtw": {
@@ -5198,17 +5199,17 @@
      "headers": {},
      "fails": 0,
      "weight": 6.0,
-     "ok": 708,
+     "ok": 709,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803006,
-     "lat_ema": 865,
+     "last_ok": 1797040446.6300848,
+     "lat_ema": 941,
      "quality": 4,
      "unknown": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "8tvmy": {
@@ -5224,12 +5225,12 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -5246,10 +5247,10 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080302,
-     "lat_ema": 226,
+     "last_ok": 1797040446.6300876,
+     "lat_ema": 269,
      "quality": 1
     },
     {
@@ -5257,9 +5258,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 0,
-     "fail": 711,
+     "fail": 712,
      "unknown": 0,
-     "consec_fail": 711,
+     "consec_fail": 712,
      "lat_ema": 0,
      "quality": 0,
      "last_ok": 0
@@ -5268,18 +5269,18 @@
      "url": "http://168.196.127.137:6001/play/a06j/index.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 613,
+     "ok": 614,
      "fail": 0,
      "unknown": 98,
      "consec_fail": 0,
-     "lat_ema": 372,
+     "lat_ema": 271,
      "quality": 4,
-     "last_ok": 1796978160.9031932
+     "last_ok": 1797040459.411736
     }
    ],
    "switches": 14,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "http://168.196.127.137:6001/play/a06j/index.m3u8"
@@ -5299,16 +5300,16 @@
      },
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803034,
-     "lat_ema": 289,
+     "last_ok": 1797040446.6300895,
+     "lat_ema": 291,
      "quality": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv4americacn": {
@@ -5324,7 +5325,7 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "unknown": 711
+     "unknown": 712
     },
     {
      "url": "https://h5cul1yar48um3t.wcetv.com/hls/cctv4.m3u8",
@@ -5352,7 +5353,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -5369,17 +5370,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 708,
+     "ok": 709,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803049,
-     "lat_ema": 169,
+     "last_ok": 1797040446.6300917,
+     "lat_ema": 555,
      "quality": 3,
      "fail": 3
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cctv4europecn": {
@@ -5395,28 +5396,28 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803058,
-     "lat_ema": 650,
+     "last_ok": 1797040446.6300938,
+     "lat_ema": 556,
      "quality": 4
     },
     {
      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
      "headers": {},
      "weight": 5.0,
-     "ok": 275,
+     "ok": 276,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 1303,
+     "lat_ema": 1115,
      "quality": 3,
-     "last_ok": 1796978163.9591243
+     "last_ok": 1797040462.4928818
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cgtncn": {
@@ -5432,16 +5433,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080307,
-     "lat_ema": 437,
+     "last_ok": 1797040446.6300957,
+     "lat_ema": 386,
      "quality": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "cgtnglobalbizcn": {
@@ -5457,16 +5458,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080308,
-     "lat_ema": 350,
+     "last_ok": 1797040446.6300972,
+     "lat_ema": 248,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "channel8sg": {
@@ -5482,17 +5483,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.080309,
-     "lat_ema": 150,
+     "last_ok": 1797040446.630099,
+     "lat_ema": 116,
      "quality": 3,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "channelusg": {
@@ -5508,17 +5509,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803099,
-     "lat_ema": 129,
+     "last_ok": 1797040446.6301005,
+     "lat_ema": 101,
      "quality": 3,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "chinatravelcn": {
@@ -5534,16 +5535,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803108,
-     "lat_ema": 192,
+     "last_ok": 1797040446.630102,
+     "lat_ema": 174,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "creatvchannel15us": {
@@ -5559,13 +5560,13 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "fail": 710,
-     "consec_fail": 710,
+     "fail": 711,
+     "consec_fail": 711,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -5582,17 +5583,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803123,
-     "lat_ema": 1076,
+     "last_ok": 1797040446.6301043,
+     "lat_ema": 1121,
      "quality": 4,
      "unknown": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "dhatr": {
@@ -5608,7 +5609,7 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "unknown": 633,
+     "unknown": 634,
      "ok": 78,
      "consec_fail": 0,
      "last_ok": 1796978153.0803134,
@@ -5617,7 +5618,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796978112.2245839,
    "healthy": true
   },
@@ -5634,16 +5635,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803144,
-     "lat_ema": 192,
+     "last_ok": 1797040446.630107,
+     "lat_ema": 172,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "ftvtaiwantw": {
@@ -5659,11 +5660,11 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -5681,21 +5682,21 @@
      "fails": 0,
      "weight": 5,
      "ok": 442,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "last_ok": 1795897386.8919044,
      "lat_ema": 1588,
      "quality": 4,
      "unknown": 6,
-     "fail": 251
+     "fail": 252
     },
     {
      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/kidsenglish.m3u8",
      "headers": {},
      "weight": 3.0,
      "ok": 443,
-     "fail": 253,
+     "fail": 254,
      "unknown": 0,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 629,
      "quality": 3,
      "last_ok": 1795900479.9265213
@@ -5705,9 +5706,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 442,
-     "fail": 254,
+     "fail": 255,
      "unknown": 2,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 1216,
      "quality": 4,
      "last_ok": 1795900488.5583503
@@ -5717,16 +5718,16 @@
      "headers": {},
      "weight": 3.0,
      "ok": 438,
-     "fail": 256,
+     "fail": 257,
      "unknown": 12,
-     "consec_fail": 181,
+     "consec_fail": 182,
      "lat_ema": 1006,
      "quality": 4,
      "last_ok": 1795903427.8700988
     }
    ],
    "switches": 12,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1795903390.6794608,
    "healthy": false,
    "active_headers": {},
@@ -5746,21 +5747,21 @@
      "fails": 0,
      "weight": 5,
      "ok": 445,
-     "consec_fail": 181,
+     "consec_fail": 182,
      "last_ok": 1795903430.0634196,
      "lat_ema": 774,
      "quality": 4,
      "unknown": 13,
-     "fail": 250
+     "fail": 251
     },
     {
      "url": "https://online.godstands.tv:5443/WebRTCApp/streams/mainlive.m3u8",
      "headers": {},
      "weight": 3.0,
      "ok": 439,
-     "fail": 257,
+     "fail": 258,
      "unknown": 0,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 795,
      "quality": 4,
      "last_ok": 1795900489.3754928
@@ -5770,9 +5771,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 441,
-     "fail": 254,
+     "fail": 255,
      "unknown": 1,
-     "consec_fail": 183,
+     "consec_fail": 184,
      "lat_ema": 1108,
      "quality": 4,
      "last_ok": 1795894175.4181697
@@ -5782,9 +5783,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 442,
-     "fail": 254,
+     "fail": 255,
      "unknown": 0,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 634,
      "quality": 4,
      "last_ok": 1795900479.926523
@@ -5794,9 +5795,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 438,
-     "fail": 254,
+     "fail": 255,
      "unknown": 7,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 1025,
      "quality": 4,
      "last_ok": 1795897390.6762135
@@ -5806,9 +5807,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 441,
-     "fail": 254,
+     "fail": 255,
      "unknown": 1,
-     "consec_fail": 183,
+     "consec_fail": 184,
      "lat_ema": 927,
      "quality": 4,
      "last_ok": 1795897390.676216
@@ -5818,9 +5819,9 @@
      "headers": {},
      "weight": 3.0,
      "ok": 440,
-     "fail": 255,
+     "fail": 256,
      "unknown": 1,
-     "consec_fail": 182,
+     "consec_fail": 183,
      "lat_ema": 1147,
      "quality": 4,
      "last_ok": 1795900489.3754976
@@ -5839,7 +5840,7 @@
     }
    ],
    "switches": 21,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1795903390.6794608,
    "healthy": false,
    "active_headers": {},
@@ -5858,16 +5859,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803177,
-     "lat_ema": 112,
+     "last_ok": 1797040446.6301115,
+     "lat_ema": 173,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "kixhk": {
@@ -5883,18 +5884,18 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 707,
+     "ok": 708,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803185,
-     "lat_ema": 2857,
+     "last_ok": 1797040446.6301134,
+     "lat_ema": 3193,
      "quality": 1,
      "unknown": 3,
      "fail": 1
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "llbntvchineseus": {
@@ -5911,15 +5912,15 @@
      "fails": 0,
      "weight": 5,
      "ok": 706,
-     "consec_fail": 5,
+     "consec_fail": 6,
      "last_ok": 1796738057.323216,
      "lat_ema": 240,
      "quality": 1,
-     "fail": 5
+     "fail": 6
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796737989.6530523,
    "healthy": false
   },
@@ -5937,21 +5938,21 @@
      "fails": 0,
      "weight": 5,
      "ok": 583,
-     "consec_fail": 128,
+     "consec_fail": 129,
      "last_ok": 1796128303.925785,
      "lat_ema": 199,
      "quality": 1,
-     "fail": 128
+     "fail": 129
     },
     {
      "url": "https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8",
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978167.0869405,
-     "lat_ema": 979,
+     "last_ok": 1797040464.6746955,
+     "lat_ema": 907,
      "quality": 4,
      "unknown": 1
     },
@@ -5959,42 +5960,42 @@
      "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 710,
+     "ok": 711,
      "fail": 1,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 263,
+     "lat_ema": 224,
      "quality": 4,
-     "last_ok": 1796978153.0803206
+     "last_ok": 1797040446.6301167
     },
     {
      "url": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 711,
+     "ok": 712,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 314,
+     "lat_ema": 274,
      "quality": 4,
-     "last_ok": 1796978167.086945
+     "last_ok": 1797040464.6747
     },
     {
      "url": "http://88.212.15.50/live/test_lovenature/playlist.m3u8",
      "headers": {},
      "weight": 3.0,
-     "ok": 711,
+     "ok": 712,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 317,
+     "lat_ema": 277,
      "quality": 4,
-     "last_ok": 1796978167.0869467
+     "last_ok": 1797040464.6747022
     }
    ],
    "switches": 18,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "http://88.212.15.50/live/test_love_nature_uhd_atktv/playlist.m3u8"
@@ -6012,11 +6013,11 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "unknown": 711
+     "unknown": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -6033,8 +6034,8 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "fail": 637,
-     "consec_fail": 3,
+     "fail": 638,
+     "consec_fail": 4,
      "ok": 73,
      "last_ok": 1796817361.256686,
      "lat_ema": 397,
@@ -6043,7 +6044,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 1796817320.282781,
    "healthy": false
   },
@@ -6060,10 +6061,10 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 501,
+     "ok": 502,
      "consec_fail": 0,
-     "last_ok": 1796978167.7252853,
-     "lat_ema": 275,
+     "last_ok": 1797040464.9931054,
+     "lat_ema": 193,
      "quality": 4,
      "fail": 209,
      "unknown": 1
@@ -6075,16 +6076,16 @@
      "weight": 5,
      "fail": 265,
      "consec_fail": 0,
-     "ok": 443,
-     "last_ok": 1796978153.0803227,
-     "lat_ema": 227,
+     "ok": 444,
+     "last_ok": 1797040446.6301212,
+     "lat_ema": 164,
      "quality": 1,
      "unknown": 2
     }
    ],
    "switches": 145,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "https://ntd02.akamaized.net/HD-NY/index.m3u8"
@@ -6102,10 +6103,10 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.080324,
-     "lat_ema": 195,
+     "last_ok": 1797040446.630123,
+     "lat_ema": 269,
      "quality": 3
     },
     {
@@ -6113,17 +6114,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 710,
+     "ok": 711,
      "consec_fail": 0,
-     "last_ok": 1796978167.2641246,
-     "lat_ema": 144,
+     "last_ok": 1797040464.8551145,
+     "lat_ema": 140,
      "quality": 3,
      "unknown": 1
     }
    ],
    "switches": 10,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "active_headers": {},
    "prev_active": "https://live.ntdtv.com/cwlive220/playlist.m3u8"
@@ -6141,16 +6142,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803246,
-     "lat_ema": 144,
+     "last_ok": 1797040446.630125,
+     "lat_ema": 129,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "okeymy": {
@@ -6168,16 +6169,16 @@
      },
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803258,
-     "lat_ema": 246,
+     "last_ok": 1797040446.6301265,
+     "lat_ema": 247,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "peacetvchineseae": {
@@ -6193,17 +6194,17 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 706,
+     "ok": 707,
      "consec_fail": 0,
-     "last_ok": 1796978153.0803266,
-     "lat_ema": 1556,
+     "last_ok": 1797040446.6301281,
+     "lat_ema": 1421,
      "quality": 1,
      "unknown": 5
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "techstormsg": {
@@ -6219,12 +6220,12 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -6241,12 +6242,12 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "fail": 711,
-     "consec_fail": 711
+     "fail": 712,
+     "consec_fail": 712
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": false
   },
@@ -6263,7 +6264,7 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "unknown": 711
+     "unknown": 712
     },
     {
      "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2",
@@ -6281,7 +6282,7 @@
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
    "last_ok": 0,
    "healthy": true
   },
@@ -6298,16 +6299,16 @@
      "headers": {},
      "fails": 0,
      "weight": 5,
-     "ok": 711,
+     "ok": 712,
      "consec_fail": 0,
-     "last_ok": 1796978153.08033,
-     "lat_ema": 117,
+     "last_ok": 1797040446.630133,
+     "lat_ema": 165,
      "quality": 4
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true
   },
   "discoverychannelsoutheastasiasg": {
@@ -6323,19 +6324,19 @@
      "url": "http://antm.dynu.net:14285/rtp/232.84.1.47:8262",
      "headers": {},
      "weight": 5.0,
-     "ok": 150,
+     "ok": 151,
      "fail": 6,
      "unknown": 74,
-     "consec_fail": 1,
-     "lat_ema": 977,
+     "consec_fail": 0,
+     "lat_ema": 993,
      "quality": 1,
-     "last_ok": 1796923166.7369685
+     "last_ok": 1797040446.6301348
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796923125.8461318,
-   "healthy": false,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
+   "healthy": true,
    "prev_active": ""
   },
   "yanbiancinesecomprehensivechannelcn": {
@@ -6351,18 +6352,18 @@
      "url": "https://srs.iybtv.cn/video/YBTV11/index.m3u8",
      "headers": {},
      "weight": 6.0,
-     "ok": 143,
+     "ok": 144,
      "fail": 0,
      "unknown": 11,
      "consec_fail": 0,
-     "lat_ema": 4241,
+     "lat_ema": 3866,
      "quality": 4,
-     "last_ok": 1796923166.7369702
+     "last_ok": 1797040446.6301365
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796923125.8461318,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6379,18 +6380,18 @@
      "url": "https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8",
      "headers": {},
      "weight": 5.0,
-     "ok": 122,
+     "ok": 123,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 101,
+     "lat_ema": 82,
      "quality": 4,
-     "last_ok": 1796978153.080332
+     "last_ok": 1797040446.6301384
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6407,18 +6408,18 @@
      "url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
      "headers": {},
      "weight": 5.0,
-     "ok": 122,
+     "ok": 123,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 111,
+     "lat_ema": 89,
      "quality": 4,
-     "last_ok": 1796978153.080333
+     "last_ok": 1797040446.63014
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6435,18 +6436,18 @@
      "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
      "headers": {},
      "weight": 5.0,
-     "ok": 122,
+     "ok": 123,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 109,
+     "lat_ema": 86,
      "quality": 4,
-     "last_ok": 1796978153.0803342
+     "last_ok": 1797040446.6301417
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6463,18 +6464,18 @@
      "url": "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
      "headers": {},
      "weight": 6.0,
-     "ok": 55,
+     "ok": 56,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 807,
+     "lat_ema": 747,
      "quality": 3,
-     "last_ok": 1796978153.0803351
+     "last_ok": 1797040446.6301434
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6491,18 +6492,18 @@
      "url": "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8",
      "headers": {},
      "weight": 6.0,
-     "ok": 29,
+     "ok": 30,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 643,
+     "lat_ema": 711,
      "quality": 0,
-     "last_ok": 1796978153.080336
+     "last_ok": 1797040446.6301455
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6519,18 +6520,18 @@
      "url": "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8",
      "headers": {},
      "weight": 6.0,
-     "ok": 29,
+     "ok": 30,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 601,
+     "lat_ema": 665,
      "quality": 3,
-     "last_ok": 1796978153.080337
+     "last_ok": 1797040446.6301472
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6547,18 +6548,18 @@
      "url": "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8",
      "headers": {},
      "weight": 6.0,
-     "ok": 29,
+     "ok": 30,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 530,
+     "lat_ema": 560,
      "quality": 0,
-     "last_ok": 1796978153.0803382
+     "last_ok": 1797040446.6301494
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6575,18 +6576,18 @@
      "url": "http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub",
      "headers": {},
      "weight": 6.0,
-     "ok": 9,
+     "ok": 10,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 168,
+     "lat_ema": 173,
      "quality": 0,
-     "last_ok": 1796978153.080339
+     "last_ok": 1797040446.6301506
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   },
@@ -6603,211 +6604,23 @@
      "url": "http://192.151.150.154/live/hnyl.m3u8",
      "headers": {},
      "weight": 6.0,
-     "ok": 9,
+     "ok": 10,
      "fail": 0,
      "unknown": 0,
      "consec_fail": 0,
-     "lat_ema": 168,
+     "lat_ema": 151,
      "quality": 2,
-     "last_ok": 1796978153.08034
+     "last_ok": 1797040446.6301522
     }
    ],
    "switches": 0,
-   "last_check": 1796978112.2245839,
-   "last_ok": 1796978112.2245839,
+   "last_check": 1797040406.1189716,
+   "last_ok": 1797040406.1189716,
    "healthy": true,
    "prev_active": ""
   }
  },
  "log": [
-  {
-   "t": 1796870065.205494,
-   "msg": "[God Stands 中文台] 备用池 6 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796870065.205494,
-   "msg": "[LLBN 中文台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796870065.205494,
-   "msg": "[meWATCH 直播1台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796870065.205494,
-   "msg": "[TechStorm 科技频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796870065.205494,
-   "msg": "[Thrill 惊悚频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[CCTV-4K 超高清] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[CCTV-5+ 体育赛事] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[CCTV-16 奥林匹克] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[CND 中学生电影频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[东方卫视(国际)] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[HomePlus 家庭频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[湖南新闻频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[湖南政法频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[湖南女性频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[江西少儿频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[江西都市频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[江西经济生活频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[江西电影频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[江西公共·农业频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[吉林都市频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[吉林生活频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[吉林电影频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[吉林乡村频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[南昌新闻综合频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东农科频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东少儿频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东生活频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东齐鲁频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东体育频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[山东综艺频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[深圳卫视] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[通化电视台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[金砖国家电视中文频道] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[香港国际财经台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[HOY 资讯台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[HOY 综合台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[港台电视31] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[港台电视32] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[港台电视33] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[港台电视34] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[港台电视35] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[大爱一台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[大爱二台] 备用池 1 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[大立电视] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[原住民电视] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[MOMO 综合台] 备用池 0 个地址均不可用，标记待修复"
-  },
-  {
-   "t": 1796923125.8461318,
-   "msg": "[马来西亚8TV] 备用池 0 个地址均不可用，标记待修复"
-  },
   {
    "t": 1796923125.8461318,
    "msg": "[CreaTV 15频道] 备用池 0 个地址均不可用，标记待修复"
@@ -7019,9 +6832,197 @@
   {
    "t": 1796978112.2245839,
    "msg": "[Discovery 频道 Southeast Asia] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[CCTV-4K 超高清] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[CCTV-5+ 体育赛事] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[CCTV-16 奥林匹克] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[东方卫视(国际)] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[鹤壁新闻频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[HomePlus 家庭频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[湖南新闻频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[湖南政法频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[湖南女性频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[江西少儿频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[江西都市频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[江西经济生活频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[江西电影频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[江西公共·农业频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[吉林都市频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[吉林生活频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[吉林电影频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[吉林乡村频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[南昌新闻综合频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东农科频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东少儿频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东生活频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东齐鲁频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东体育频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[山东综艺频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[深圳卫视] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[通化电视台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[香港国际财经台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[HOY 资讯台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[HOY 综合台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[港台电视32] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[港台电视33] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[港台电视34] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[港台电视35] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[大爱一台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[大爱二台] 备用池 1 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[大立电视] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[原住民电视] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[MOMO 综合台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[马来西亚8TV] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[CreaTV 15频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[God Stands 儿童中文台] 备用池 3 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[God Stands 中文台] 备用池 6 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[LLBN 中文台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[meWATCH 直播1台] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[TechStorm 科技频道] 备用池 0 个地址均不可用，标记待修复"
+  },
+  {
+   "t": 1797040406.1189716,
+   "msg": "[Thrill 惊悚频道] 备用池 0 个地址均不可用，标记待修复"
   }
  ],
- "updated": "2026-12-11T08:36:07.725315+00:00",
+ "updated": "2026-12-12T01:54:24.993132+00:00",
  "names_hash": "8917b195b75f5582f4a77eeb0985089c",
  "opt_cursor": 0
 }
