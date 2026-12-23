@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-12-22T23:50:58.691464+00:00
+# 自动维护：2026-12-23T03:47:14.277033+00:00
 # 纯净版：只保留未确认失效的频道
 # 通用兼容格式：频道信息行之后紧跟播放地址
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" group-title="大陆",ABN 中国频道
@@ -108,6 +108,8 @@ http://live.cztv.cc:85/live/sjpd.m3u8
 http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8
 #EXTINF:-1 tvg-id="DongguanComprehensiveNewsChannel.cn@SD" tvg-name="东莞综合新闻频道" group-title="大陆",东莞综合新闻频道
 http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
+#EXTINF:-1 tvg-id="DragonTVInternational.cn@SD" tvg-name="东方卫视(国际)" group-title="大陆",东方卫视(国际)
+https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 #EXTINF:-1 tvg-id="DunhuangTV.cn@SD" tvg-name="敦煌电视台" group-title="大陆",敦煌电视台
 http://117.156.28.119/270000001111/1110000028/index.m3u8
 #EXTINF:-1 tvg-id="FengshangShoppingChannel.cn@SD" tvg-name="风尚购物频道" group-title="大陆",风尚购物频道
@@ -354,6 +356,8 @@ https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
 https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 tvg-id="CloseUpChina.cn@SD" tvg-name="海外频道·Close-Up China" group-title="华语",海外频道·Close-Up China
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
+#EXTINF:-1 tvg-id="CreaTVChannel15.us@SD" tvg-name="CreaTV 15频道" group-title="华语",CreaTV 15频道
+https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="大爱电视(印尼)" group-title="华语",大爱电视(印尼)
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="DHA.tr@SD" tvg-name="DHA 电视" group-title="华语",DHA 电视
