@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动维护：2026-12-24T16:49:57.038513+00:00
+# 自动维护：2026-12-24T21:42:23.422512+00:00
 # VLC/Kodi 增强版：含断流重连与缓冲优化（普通播放器请用 live.m3u）
 #EXTINF:-1 tvg-id="ABNChina.us@SD" tvg-name="ABN 中国频道" tvg-logo="https://i.imgur.com/zagVLQH.png" group-title="大陆",ABN 中国频道
 #EXTVLCOPT:http-reconnect=true
@@ -161,10 +161,6 @@ http://117.161.133.51:81/gitv_live/G_CETV-1/G_CETV-1.m3u8?p=GITV
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://117.161.133.51:81/gitv_live/G_CETV-2/G_CETV-2.m3u8?p=GITV
-#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="海外频道·CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="大陆",海外频道·CETV-3
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CHCAction.cn@SD" tvg-name="CHC 动作电影" tvg-logo="https://i.imgur.com/AuiVcyh.png" group-title="大陆",CHC 动作电影
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -177,10 +173,6 @@ http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/inde
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://125.210.152.18:9090/live/FXZL_750.m3u8
-#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-name="Changsha 新闻频道" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="大陆",Changsha 新闻频道
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-id="ChaozhouPublicChannel.cn@SD" tvg-name="潮州公共频道" tvg-logo="https://i.imgur.com/8YIrgB7.png" group-title="大陆",潮州公共频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -289,10 +281,6 @@ https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://192.151.150.154/live/hnyl.m3u8
-#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-name="湖南政法频道" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="大陆",湖南政法频道
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 tvg-id="HunanTV.cn@SD" tvg-name="湖南卫视" tvg-logo="https://parco-zh.github.io/demo/HNWS.png" group-title="大陆",湖南卫视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -413,10 +401,6 @@ http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
-#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="金砖国家电视中文频道" tvg-logo="https://i.imgur.com/896132Z.png" group-title="大陆",金砖国家电视中文频道
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 tvg-id="TianjinTV.cn@SD" tvg-name="天津卫视" tvg-logo="https://i.imgur.com/Bg24eaH.png" group-title="大陆",天津卫视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -513,6 +497,14 @@ http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
+#EXTINF:-1 tvg-id="HOY77.hk@SD" tvg-name="海外频道·HOY 77" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/45/HOY_77_%282026%29.png" group-title="中国香港",海外频道·HOY 77
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-id="HOY78.hk@SD" tvg-name="海外频道·HOY 78" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/HOY_78_%282026%29.png" group-title="中国香港",海外频道·HOY 78
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-id="Jade.hk@SD" tvg-name="TVB 翡翠台" tvg-logo="https://raw.githubusercontent.com/wanglindl/TVlogo/main/img/TVB1.png" group-title="中国香港",TVB 翡翠台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -541,6 +533,10 @@ https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-id="ViuTVsix.hk@SD" tvg-name="海外频道·ViuTVsix" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ViuTVsix-logo.svg/960px-ViuTVsix-logo.svg.png" group-title="中国香港",海外频道·ViuTVsix
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-id="CanalMacau.mo@SD" tvg-name="澳门有线电视" tvg-logo="https://i.imgur.com/oFPUZ97.png" group-title="中国澳门",澳门有线电视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -589,6 +585,10 @@ https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CG
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="CTiEntertainment.tw@SD" tvg-name="CTi 娱乐" tvg-logo="https://i.imgur.com/FLzDLMv.png" group-title="中国台湾",CTi 娱乐
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-id="CTiVariety.tw@SD" tvg-name="中天综合台" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="中国台湾",中天综合台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -605,10 +605,18 @@ http://125.227.210.55:1004/VideoInput/play.ts
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCMovie.tw@SD" tvg-name="EBC 电影" tvg-logo="https://i.imgur.com/wCHFqoD.png" group-title="中国台湾",EBC 电影
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-id="EBCNews.tw@SD" tvg-name="东森新闻" tvg-logo="https://i.imgur.com/QFZs80p.png" group-title="中国台湾",东森新闻
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-id="EBCVariety.tw@SD" tvg-name="EBC 综艺" tvg-logo="https://i.imgur.com/H0lfVpg.png" group-title="中国台湾",EBC 综艺
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-id="FTV.tw@SD" tvg-name="民视" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="中国台湾",民视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -661,10 +669,18 @@ http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="VideolandMaxTV.tw@SD" tvg-name="Videoland Max 电视台" tvg-logo="https://i.imgur.com/YGOpkiy.png" group-title="中国台湾",Videoland Max 电视台
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
 #EXTINF:-1 tvg-id="WXTV.tw@SD" tvg-name="WXTV 电视" tvg-logo="https://i.imgur.com/s8tiTeb.png" group-title="中国台湾",WXTV 电视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@World" tvg-name="Arirang 电视台" tvg-logo="https://i.imgur.com/Asu5pE9.png" group-title="华语",Arirang 电视台
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BabyFirst.us@US" tvg-name="BabyFirst 婴幼儿频道" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="华语",BabyFirst 婴幼儿频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -717,10 +733,6 @@ https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8
-#EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="大爱电视(印尼)" tvg-logo="https://i.imgur.com/YC7JCHo.png" group-title="华语",大爱电视(印尼)
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:network-caching=1000
-https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="DHA.tr@SD" tvg-name="DHA 电视" tvg-logo="https://i.imgur.com/VZhag2x.png" group-title="华语",DHA 电视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -789,10 +801,18 @@ http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
+#EXTINF:-1 tvg-id="CETV3.cn@SD" tvg-name="海外频道·CETV-3" tvg-logo="https://i.imgur.com/nkXzRJ6.png" group-title="待修复·大陆",海外频道·CETV-3
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://38.75.136.137:98/gslb/dsdqpub/cetv3.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CNDFilmMiddleSchoolChannel.cn@SD" tvg-name="CND 中学生电影频道" tvg-logo="https://i.imgur.com/4uG8HsQ.png" group-title="待修复·大陆",CND 中学生电影频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+#EXTINF:-1 tvg-id="ChangshaNewsChannel.cn@SD" tvg-name="Changsha 新闻频道" tvg-logo="https://www.tvchinese.net/uploads/tv/csxwpd.jpg" group-title="待修复·大陆",Changsha 新闻频道
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-id="GuangdongSatelliteTV.cn@SD" tvg-name="广东卫视" tvg-logo="https://parco-zh.github.io/demo/guangdong.jpg" group-title="待修复·大陆",广东卫视
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -809,6 +829,10 @@ https://homeplushls.wns.live/hls/stream.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://35848.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8
+#EXTINF:-1 tvg-id="HunanPoliticsLawChannel.cn@SD" tvg-name="湖南政法频道" tvg-logo="https://www.tvchinese.net/uploads/tv/cszfpd.jpg" group-title="待修复·大陆",湖南政法频道
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 tvg-id="HunanWomensChannel.cn@SD" tvg-name="湖南女性频道" tvg-logo="https://www.tvchinese.net/uploads/tv/csnxpd.jpg" group-title="待修复·大陆",湖南女性频道
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -889,6 +913,10 @@ http://livealone302.iqilu.com/iqilu/zypd.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://livepull-tcms.sztv.com.cn/live/sz4Kpgm.m3u8
+#EXTINF:-1 tvg-id="TVBRICSChinese.cn@SD" tvg-name="金砖国家电视中文频道" tvg-logo="https://i.imgur.com/896132Z.png" group-title="待修复·大陆",金砖国家电视中文频道
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 #EXTINF:-1 tvg-id="TonghuaTV.cn@SD" tvg-name="通化电视台" tvg-logo="https://www.tvchinese.net/uploads/tv/thtv1.jpg" group-title="待修复·大陆",通化电视台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -897,6 +925,10 @@ http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/in
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:-1 tvg-id="HOY76.hk@SD" tvg-name="海外频道·HOY 76" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a5/HOY_76_%282026%29.png" group-title="待修复·中国香港",海外频道·HOY 76
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
 #EXTINF:-1 tvg-id="HOYInfotainment.hk@HD" tvg-name="HOY 资讯台" tvg-logo="https://i.imgur.com/LNokYLQ.png" group-title="待修复·中国香港",HOY 资讯台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -925,6 +957,18 @@ https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/master.m3u8
+#EXTINF:-1 tvg-id="nowBaoguMovies.hk@SD" tvg-name="海外频道·now Baogu Movies" tvg-logo="https://i.imgur.com/3BnztrM.png" group-title="待修复·中国香港",海外频道·now Baogu Movies
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-id="nowBaoguSuperstars.hk@SD" tvg-name="海外频道·now Baogu Superstars" tvg-logo="https://i.imgur.com/d2atGOi.png" group-title="待修复·中国香港",海外频道·now Baogu Superstars
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-id="nowChineseDramaChannel.hk@SD" tvg-name="now Chinese Drama 频道" tvg-logo="https://i.imgur.com/yNPdhWu.png" group-title="待修复·中国香港",now Chinese Drama 频道
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-id="DaAi1.tw@SD" tvg-name="大爱一台" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="待修复·中国台湾",大爱一台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -961,6 +1005,18 @@ http://111.59.139.85:11888/tsfile/live/1222_1.m3u8?key=txiptv
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 http://111.59.139.85:11888/tsfile/live/1220_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-id="VideolandDrama.tw@SD" tvg-name="海外频道·Videoland Drama" tvg-logo="https://drama.videoland.com.tw/images/drama_logo.png" group-title="待修复·中国台湾",海外频道·Videoland Drama
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-id="VideolandMovie.tw@SD" tvg-name="Videoland 电影" tvg-logo="https://i.imgur.com/nrurO3e.png" group-title="待修复·中国台湾",Videoland 电影
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-id="VideolandSports.tw@SD" tvg-name="Videoland 体育" tvg-logo="https://i.imgur.com/9FCjq5E.png" group-title="待修复·中国台湾",Videoland 体育
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="8TV.my@SD" tvg-name="马来西亚8TV" tvg-logo="https://i.imgur.com/Jkx9W88.png" group-title="待修复·华语",马来西亚8TV
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
@@ -969,6 +1025,10 @@ http://cdn6.163189.xyz/163189/8tv
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
 https://reflect-creatv.cablecast.tv/live-13/live/stream-1/live.m3u8
+#EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-name="大爱电视(印尼)" tvg-logo="https://i.imgur.com/YC7JCHo.png" group-title="待修复·华语",大爱电视(印尼)
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:network-caching=1000
+https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="GodStandsKidsClubTV.pk@Chinese" tvg-name="God Stands 儿童中文台" tvg-logo="https://i.imgur.com/FxDBbpz.jpeg" group-title="待修复·华语",God Stands 儿童中文台
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:network-caching=1000
